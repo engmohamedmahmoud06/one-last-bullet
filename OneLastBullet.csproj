@@ -9,8 +9,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Update="Resources\*.png">
+    <None Update="*.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <TargetPath>Resources\%(Filename)%(Extension)</TargetPath>
     </None>
   </ItemGroup>
 
